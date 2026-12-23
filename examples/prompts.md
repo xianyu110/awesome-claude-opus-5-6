@@ -1,1 +1,56 @@
-IyBDbGF1ZGUgT3B1cyA1LjYg5Y+v5aSN55So5o+Q56S66K+N77yIOCDmnaHvvIkKCj4g5qih5Z6L77yaYGNsYXVkZS1vcHVzLTUtNmDvvIhb5a6e5rWL5LiT6aG1XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLW9wdXMtNS02Lmh0bWwp77yJ77yb5pel5bi45om56YeP5Lu75Yqh5Y+v5pu/5o2i5Li6IGBjbGF1ZGUtc29ubmV0LTUtNmDjgIIKCiMjIDEuIOS7o+eggempseWKqOeahOi/nue7remVnOWktOinhumikQpgYGAK5YaZ5LiA5Liq6Ieq5YyF5ZCrIFB5dGhvbiDnqIvluo/vvIhQaWxsb3cgKyBudW1weSDmiJYgV2ViR0zvvInvvIzmuLLmn5MgMTAg56eS6L+e57ut5o6o6ZWc77yaCuS7juS4gOeJh+e6ouadieael+aOqOi/m+WIsOWNleaguemSiOWPtu+8jOeUu+mdouinkuiQveaYvuekuuWKqOaAgeavlOS+i+Wwuu+8iOexsyDihpIg5b6u57GzIOKGkiDnurPnsbPvvInjgIIK6KaB5rGC77ya5omA5pyJ5bC65bqm5Y+C5pWw6ZuG5Lit5Zyo6aG26YOoIENPTkZJRyDlrZflhbjvvIzmlLnkuIDkuKrmlbDlrZfljbPlj6/ph43mlrDmuLLmn5PvvJsK6L6T5Ye65riy5p+T5ZG95Luk5LiO6aKE6K6h6ICX5pe244CC6Zu25aSW6YOo57Sg5p2Q44CCCmBgYAoKIyMgMi4g5rWB5L2TICsg5YWJ54Wn5Y+M56iL5bqP55+t6KeG6aKRCmBgYArliIbliKvnvJblhpnkuKTlpZfnqIvluo/vvJooMSkg57OW5rWG5rWB5Yqo54mp55CG5qih5ouf77ybKDIpIOWFieeFpy/pq5jlhYnnnYDoibLjgIIK5ZCI5oiQIDIwIOenkiAyNGZwcyDop4bpopHvvIzkuI3kvb/nlKjku7vkvZXlpJbpg6jlm77niYfmiJbop4bpopHntKDmnZDjgIIK57uZ5Ye65Y+v6LCD6IqC55qE57KY5bqm44CB5YWJ54Wn6KeS5bqm5LiO5pe26ZW/5Y+C5pWw44CCCmBgYAoKIyMgMy4g5rWP6KeI5Zmo5YaF6Jma5oufIExpbnV4IOeUteiEkQpgYGAK5Zyo5Y2V5LiqIEhUTUwg5paH5Lu26YeM5a6e546w5LiA5Liq5Y+v5Zyo5rWP6KeI5Zmo5ZCv5Yqo55qE5pyA5bCPIExpbnV4IOmjjuagvOahjOmdou+8mgrnu4jnq6/jgIHmlofku7bmoJHjgIHov5vnqIvliJfooajjgIHnroDljZXnvJbovpHlmajvvJvopoHmsYLlj6/lnKggMTAg5YiG6ZKf5YaF5a6M5oiQ44CCCuWFiOi+k+WHuuWunueOsOiuoeWIkuS4jumjjumZqeeCue+8jOWGjeWGmeS7o+egge+8jOacgOWQjue7meWHuuiHquajgOa4heWNleOAggpgYGAKCiMjIDQuIOmVv+WNj+iuruS4jumZhOS7tuS6pOWPieWuoeiuoQpgYGAK6YCQ5p2h5q+U5a+55Li75Y2P6K6u5LiO5YWo6YOo6ZmE5Lu2L+WOhuasoeS/ruiuou+8jOi+k+WHuuihqOagvO+8mgpb5p2h5qy+57yW5Y+3IHwg5Li75Y2P6K6u6KGo6L+wIHwg5L+u6K6iL+mZhOS7tuihqOi/sCB8IOW3ruW8guexu+WeiyB8IOmjjumZqeetiee6pyB8IOivgeaNruS9jee9rl3jgIIK6YeN54K55qOA5p+l5a+55aSW5oqr6Zyy5Y+j5b6E5LiO5Y2P6K6u57qm5a6a5piv5ZCm5Yay56qB77yb5Y+q5byV55So5Y6f5paH77yM5LiN6IeG5rWL44CCCmBgYAoKIyMgNS4gM0Qg6Zu25Lu25bu65qih5LiO5ouG6KejCmBgYArkuLrkuIDkuKrmoYzpnaLnuqflsI/lnovmlK/mnrblu7rmqKHvvJrnu5nlh7rpm7bku7bmuIXljZXjgIHlsLrlr7jjgIHoo4XphY3pobrluo/kuI7lubLmtonmo4Dmn6XjgIIK6L6T5Ye65Y+v5peL6L2sL+aLhuinoy/mlLnlsLrlr7jnmoTohJrmnKzvvIzlubbmiorlsLrlr7jlj5jph4/pm4bkuK3kuLrlj4LmlbDooajjgIIKYGBgCgojIyA2LiDnvZHpobXorr7orqHnqL/lg4/ntKDnuqflr7npvZDvvIhTb25uZXQgNS42IOabtOWIkueul++8iQpgYGAK5a+554WnIGRlc2lnbi5wbmcg5LiO5b2T5YmN6aG16Z2i5oiq5Zu+77yM5YiX5Ye65omA5pyJ5beu5byC77yI5ZCr6Ze06LedIOKJpTJweOOAgeWtl+WPt+OAgeminOiJsuOAgeWvuem9kO+8ie+8jArmjInkuKXph43luqbmjpLluo/lkI7nm7TmjqXkv67mlLnku6PnoIHvvIzlubbor7TmmI7mr4/lpITkv67mlLnlr7nlupTnmoTlt67lvILnvJblj7fjgIIKYGBgCgojIyA3LiDoh6rmo4DigJTmjaLmlrnmoYjlvqrnjq8KYGBgCuWujOaIkOS7u+WKoeWQjueLrOeri+aJp+ihjOiHquajgO+8muWIl+WHuiAzIOmhueWPr+mqjOivgeaWreiogOW5tui/kOihjO+8mwrku7vkuIDmlq3oqIDlpLHotKXliJnmjaLkuIDnp43lrp7njrDmgJ3ot6/ph43or5XvvIzmnIDlpJogMyDova7vvIzmnIDlkI7miqXlkYrmr4/ova7nu5PmnpzjgIIKYGBgCgojIyA4LiDmqKHlnovliIblt6XkuI7pooTnrpfmjqfliLYKYGBgCuaKiuS7peS4i+mcgOaxguaLhuaIkOOAjOW/hemhu+eUqCBPcHVzIDUuNuOAjeS4juOAjOWPr+eUqCBTb25uZXQgNS42IC8gSGFpa3UgNS4144CN5Lik57G75a2Q5Lu75Yqh77yMCue7meWHuuavj+exu+eahOi+k+WFpeinhOaooemihOS8sOOAgeaOqOiNkOaooeWeiyBJRCDkuI7miJDmnKzkvJjljJblu7rorq7jgIIKYGBgCg==
+# Claude Opus 5.6 可复用提示词（8 条）
+
+> 模型：`claude-opus-5-6`（[实测专页](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html)）；日常批量任务可替换为 `claude-sonnet-5-6`。
+
+## 1. 代码驱动的连续镜头视频
+```
+写一个自包含 Python 程序（Pillow + numpy 或 WebGL），渲染 10 秒连续推镜：
+从一片红杉林推进到单根针叶，画面角落显示动态比例尺（米 → 微米 → 纳米）。
+要求：所有尺度参数集中在顶部 CONFIG 字典，改一个数字即可重新渲染；
+输出渲染命令与预计耗时。零外部素材。
+```
+
+## 2. 流体 + 光照双程序短视频
+```
+分别编写两套程序：(1) 糖浆流动物理模拟；(2) 光照/高光着色。
+合成 20 秒 24fps 视频，不使用任何外部图片或视频素材。
+给出可调节的粘度、光照角度与时长参数。
+```
+
+## 3. 浏览器内虚拟 Linux 电脑
+```
+在单个 HTML 文件里实现一个可在浏览器启动的最小 Linux 风格桌面：
+终端、文件树、进程列表、简单编辑器；要求可在 10 分钟内完成。
+先输出实现计划与风险点，再写代码，最后给出自检清单。
+```
+
+## 4. 长协议与附件交叉审计
+```
+逐条比对主协议与全部附件/历次修订，输出表格：
+[条款编号 | 主协议表述 | 修订/附件表述 | 差异类型 | 风险等级 | 证据位置]。
+重点检查对外披露口径与协议约定是否冲突；只引用原文，不臆测。
+```
+
+## 5. 3D 零件建模与拆解
+```
+为一个桌面级小型支架建模：给出零件清单、尺寸、装配顺序与干涉检查。
+输出可旋转/拆解/改尺寸的脚本，并把尺寸变量集中为参数表。
+```
+
+## 6. 网页设计稿像素级对齐（Sonnet 5.6 更划算）
+```
+对照 design.png 与当前页面截图，列出所有差异（含间距 ≥2px、字号、颜色、对齐），
+按严重度排序后直接修改代码，并说明每处修改对应的差异编号。
+```
+
+## 7. 自检—换方案循环
+```
+完成任务后独立执行自检：列出 3 项可验证断言并运行；
+任一断言失败则换一种实现思路重试，最多 3 轮，最后报告每轮结果。
+```
+
+## 8. 模型分工与预算控制
+```
+把以下需求拆成「必须用 Opus 5.6」与「可用 Sonnet 5.6 / Haiku 5.5」两类子任务，
+给出每类的输入规模预估、推荐模型 ID 与成本优化建议。
+```

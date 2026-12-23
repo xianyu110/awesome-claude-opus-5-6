@@ -1,1 +1,25 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnlKggT3BlbkFJIOWFvOWuueaOpeWPo+iwg+eUqCBjbGF1ZGUtb3B1cy01LTbjgIIKCueOr+Wig+WPmOmHj++8mgogICAgVFJZQUxMQVBJX0tFWT3kvaDnmoQgVHJ5QWxsQVBJIOWvhumSpQogICAgVFJZQUxMQVBJX0JBU0VfVVJMPWh0dHBzOi8vdHJ5YWxsYXBpLmNvbS92MSAgICMg5Zu95YaF6IqC54K577yaaHR0cHM6Ly9hcGkudHJ5YWxsYXBpLmNvbS92MQoK6K+05piO77ya5a6e6ZmF5omj6LS5ID0gdW5pdF9wcmljZSDDlyDku6TniYzliIbnu4TlgI3njofvvIzor7fku6XmqKHlnovlrp7mtYvkuJPpobXkuI7osIPnlKjlvZPml6XpobXpnaLkuLrlh4bjgIIKIiIiCmltcG9ydCBvcwpmcm9tIG9wZW5haSBpbXBvcnQgT3BlbkFJCgpjbGllbnQgPSBPcGVuQUkoCiAgICBhcGlfa2V5PW9zLmVudmlyb25bIlRSWUFMTEFQSV9LRVkiXSwKICAgIGJhc2VfdXJsPW9zLmVudmlyb24uZ2V0KCJUUllBTExBUElfQkFTRV9VUkwiLCAiaHR0cHM6Ly90cnlhbGxhcGkuY29tL3YxIiksCikKCnJlc3AgPSBjbGllbnQuY2hhdC5jb21wbGV0aW9ucy5jcmVhdGUoCiAgICBtb2RlbD0iY2xhdWRlLW9wdXMtNS02IiwKICAgIG1lc3NhZ2VzPVsKICAgICAgICB7InJvbGUiOiAic3lzdGVtIiwgImNvbnRlbnQiOiAi5L2g5piv5Lil6LCo44CB5Y+v6aqM6K+B55qE5oqA5pyv5Yqp5omL77yM6L6T5Ye66KaB57uZ5Ye65L6d5o2u44CCIn0sCiAgICAgICAgeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6ICfnlKggUHl0aG9uIOWGmeS4gOS4quWPr+e8lui+keWPguaVsOeahOeoi+W6j++8jOa4suafkyAxMCDnp5LjgIzku47mo67mnpfmjqjov5vliLDkuIDniYfpkojlj7bjgI3nmoTov57nu63plZzlpLTvvIzlubbor7TmmI7lpoLkvZXkv67mlLnlj4LmlbDph43mlrDmuLLmn5MnfSwKICAgIF0sCikKcHJpbnQocmVzcC5jaG9pY2VzWzBdLm1lc3NhZ2UuY29udGVudCkK
+#!/usr/bin/env python3
+"""用 OpenAI 兼容接口调用 claude-opus-5-6。
+
+环境变量：
+    TRYALLAPI_KEY=你的 TryAllAPI 密钥
+    TRYALLAPI_BASE_URL=https://tryallapi.com/v1   # 国内节点：https://api.tryallapi.com/v1
+
+说明：实际扣费 = unit_price × 令牌分组倍率，请以模型实测专页与调用当日页面为准。
+"""
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["TRYALLAPI_KEY"],
+    base_url=os.environ.get("TRYALLAPI_BASE_URL", "https://tryallapi.com/v1"),
+)
+
+resp = client.chat.completions.create(
+    model="claude-opus-5-6",
+    messages=[
+        {"role": "system", "content": "你是严谨、可验证的技术助手，输出要给出依据。"},
+        {"role": "user", "content": '用 Python 写一个可编辑参数的程序，渲染 10 秒「从森林推进到一片针叶」的连续镜头，并说明如何修改参数重新渲染'},
+    ],
+)
+print(resp.choices[0].message.content)

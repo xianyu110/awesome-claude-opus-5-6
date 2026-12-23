@@ -1,1 +1,121 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiMg4pyoIEF3ZXNvbWUgQ2xhdWRlIE9wdXMgNS42CgoqKuacgOWFqCBPcHVzIDUuNiDkuK3mloflrp7miJjnm67lvZUgwrcg5qGI5L6LIC8g5o+Q56S66K+NIC8g5Z+65YeGIC8g5qih5Z6L6Lev55SxIC8g5Y+v6L+Q6KGM56S65L6LKioKClshW0FnZW50IFNraWxsc10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9DdXJhdGVkLTIwMjYtLTEyLS0yMi04YjVjZjYpXSgjLeS4uuS7gOS5iOaYry1vcHVzLTU2KQpbIVtBcnRpZmljaWFsIEFuYWx5c2lzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL0FBJTIwSW50ZWxsaWdlbmNlLTY1LjAlMjAlMjMxLWUxMWQ0OCldKCMt54Ot5bqm5LiO5qac5Y2VKQpbIVtUcnlBbGxBUEkg5a6e5rWLXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1RyeUFsbEFQSS0xNy45JUU0JUJBJUJGJUU4JUIwJTgzJUU3JTk0JUE4LTA1OTY2OSldKCMt5a6e5rWL5YWl5Y+jLS10cnlhbGxhcGkpClshW0xpY2Vuc2U6IE1JVF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9MaWNlbnNlLU1JVC15ZWxsb3cuc3ZnKV0oTElDRU5TRSkKClvkuK3mloddKCMt5Lit5paHKSDCtyBbRW5nbGlzaF0oIy1lbmdsaXNoKSDCtyBb5qGI5L6L55uu5b2VXSgjLeeyvumAieahiOS+i+ebruW9lSkgwrcgW+aPkOekuuivjV0oIy3lj6/nm7TmjqXlpI3nlKjnmoTmj5DnpLror40pIMK3IFvmqKHlnovot6/nlLFdKCMt5qih5Z6L6Lev55SxKQoKPC9kaXY+CgotLS0KCiMjIPCfh6jwn4ezIOS4reaWhwoKPiAjIyMg8J+agCDlnKjlk6rph4znlKjvvIjlt7Llrp7mtYvlj6/nlKjvvIkKPgo+IC0gKipUcnlBbGxBUEkg57uf5LiA5YWl5Y+jKirvvJo8aHR0cHM6Ly90cnlhbGxhcGkuY29tLz4g77yIT3BlbkFJIOWFvOWuue+8jGBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yb5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQo+IC0gKipPcHVzIDUuNiDlrp7mtYvkuJPpobUqKu+8mltjbGF1ZGUtb3B1cy01LTYg5qih5Z6L6aG177yI5Lu35qC8IC8g5YiG57uE5YCN546HIC8g5o6l5Y+j77yJXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLW9wdXMtNS02Lmh0bWwpCj4gLSAqKjI3OCDmqKHlnovlrp7mtYvmsYfmgLsqKu+8mjxodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi8+IO+9nCBb5YWo6YOo5qih5Z6L57Si5byVXSg8aHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvI+WFqOaooeWei+e0ouW8lT4pCgojIyMg5Li65LuA5LmI5pivIE9wdXMgNS42CgoyMDI2LTEyLTIy77yMQW50aHJvcGljIOWQjOaXtuWPkeW4gyAqKkNsYXVkZSBPcHVzIDUuNioqIOS4jiAqKkNsYXVkZSBTb25uZXQgNS42KirvvIzlubbmioogU29ubmV0IDUuNiDkuIvmlL7kuLrlhY3otLnniYjpu5jorqTjgIJPcHVzIDUuNiDlnKggQXJ0aWZpY2lhbCBBbmFseXNpcyDmmbrog73mjIfmlbAgdjUuMSDkuK3ku6UgKio2NS4wIOWIhueZu+mhtioq77yM5q+UIE9wdXMgNS41IOaPkOWNh+e6piAxMCDliIbvvJvlj5HluIPlvZPlpKnljbPmiJDkuLogVHJ5QWxsQVBJIOermeWGheiwg+eUqOmHj+acgOmrmOeahOaWsOaooeWei+S5i+S4gO+8iCoqMTcuOSDkur8qKuasoeiwg+eUqOe7n+iuoeWPo+W+hO+8ieOAggoK5a6D5pyA5Ye65ZyI55qE5LiN5piv5Y2V5LiA6LeR5YiG77yM6ICM5pivKirjgIznlKjku6PnoIHnm7TmjqXnlJ/miJDlj6/kv67mlLnnmoTop4bpopEgLyAzRCAvIOi/kOihjOeOr+Wig+OAjSoq6L+Z5LiA57G756uv5Yiw56uv5Yib5L2c6IO95Yqb77ya5ZCO5pyf5pS55LiA5Liq5pWw5a2X44CB5pS55LiA5q615Y+C5pWw5Y2z5Y+v6YeN5paw5riy5p+T77yM6ICM5LiN5piv6YeN6LeR5LiA5qyh5LiN5Y+v57yW6L6R55qE55Sf5oiQ44CCCgojIyMg6YCf6KeI77yIVHJ5QWxsQVBJIOermeWGheWunua1i+WPo+W+hO+8iQoKfCDmqKHlnosgSUQgfCDljoLllYYgfCDkuIrmnrbml6XmnJ8gfCDnq5nlhoUgdW5pdF9wcmljZSB8IOWIhue7hOWAjeeOhyjlhaUv5Ye6KSB8IOiDveWKm+agh+etviB8IOWunua1i+S4k+mhtSB8CnwtLS18LS0tfC0tLXwtLS06fC0tLXwtLS18LS0tfAp8IGBjbGF1ZGUtb3B1cy01LTZgIHwgQW50aHJvcGljIHwgMjAyNi0xMi0yMiB8ICQ0IHwgMiAvIDUgfCDlr7nor50s5bel5YW3LOivhuWbvizogZTnvZEgfCBb5p+l55yLXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLW9wdXMtNS02Lmh0bWwpIHwKfCBgY2xhdWRlLXNvbm5ldC01LTZgIHwgQW50aHJvcGljIHwgMjAyNi0xMi0yMiB8ICQyIHwgMSAvIDUgfCDlr7nor50s6K+G5Zu+LOW3peWFtyzogZTnvZEgfCBb5p+l55yLXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLXNvbm5ldC01LTYuaHRtbCkgfAp8IGBjbGF1ZGUtaGFpa3UtNS01YCB8IEFudGhyb3BpYyB8IDIwMjYtMTAtMDggfCAkMC4xIHwgMC4wNSAvIDUgfCDlr7nor50s6K+G5Zu+LOaAneiAgyzlt6XlhbcsMU0s6IGU572RIHwgW+afpeeci10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1oYWlrdS01LTUuaHRtbCkgfAp8IGBjbGF1ZGUtZmFibGUtNS0yYCB8IEFudGhyb3BpYyB8IDIwMjYtMTEtMTAgfCAkOCB8IDQgLyA1IHwg5a+56K+dLOivhuWbvizlt6XlhbcsMU0gfCBb5p+l55yLXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLWZhYmxlLTUtMi5odG1sKSB8Cgo+IOiuoei0ueWPo+W+hO+8muWunumZheaJo+i0uSA9IOihqOS4rSBgdW5pdF9wcmljZWAgw5cg5Luk54mM5YiG57uE5YCN546H77yb6LSt5Lmw5YiG57uE5LiN5ZCM5Y2V5Lu35LiN5ZCM77yM5LulIFvmqKHlnovlrp7mtYvkuJPpobVdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9jbGF1ZGUtb3B1cy01LTYuaHRtbCkg5ZKM6LCD55So5b2T5pel6aG16Z2i5Li65YeG44CC5LiK6KGo5Li6IDIwMjYtMTItMjMg5b+r54Wn44CCCgojIyMg54Ot5bqm5LiO5qac5Y2VCgp8IOadpea6kCB8IOe7k+aenCB8IOWPo+W+hOivtOaYjiB8CnwtLS18LS0tfC0tLXwKfCBBcnRpZmljaWFsIEFuYWx5c2lzIOaZuuiDveaMh+aVsCB2NS4x77yIMTItMjLvvIkgfCAqKk9wdXMgNS42IDY1LjAg56ysIDEqKu+8m0ZhYmxlIDUuMiA2Mi4w77ybR1BULTYuMyBBc3RyYSA2MS4w77ybU29ubmV0IDUuNiA1OS4wIHwg5a6i6KeC6K+E5rWL57u85ZCI5YiGIHwKfCBMTUFyZW5hIOS6uuexu+WBj+Wlve+8iDEyLTIz77yJIHwg5paH5pys5a+56K+dIEdQVC02LjMgQXN0cmEgMTU1MiDnrKwgMe+8m0FnZW50IOe7vOWQiCBDbGF1ZGUgRmFibGUgNS4yIDE0NDkg56ysIDEgfCDnm7LmtYvkurrnsbvlgY/lpb3vvIwqKuS4juWuouinguamnOesrOS4gOWQjeS4jeWQjCoqIHwKfCBUcnlBbGxBUEkg56uZ5YaF6LCD55So6YePIHwgYGNsYXVkZS1vcHVzLTUtNmAgMTcuOSDkur/jgIFgY2xhdWRlLXNvbm5ldC01LTZgIDIuMDMg5Lq/IHwg55yf5a6e6LCD55So54Ot5bqm77yM6Z2e5qac5Y2VIHwKCiMjIyDnsr7pgInmoYjkvovnm67lvZUKCnwgIyB8IOWcuuaZryB8IOWBmuazlSAvIOWFs+mUruaPkOekuiB8IOadpea6kCB8CnwtLS18LS0tfC0tLXwtLS18CnwgMSB8IOe6ouadieaelyDihpIg6ZKI5Y+2IOKGkiDljp/lrZDjgIzkuIDplZzliLDlupXjgI0gfCDorqnmqKHlnovoh6rlhpnnqIvluo/muLLmn5Pov57nu63lsLrluqbplZzlpLTvvIznlLvpnaLop5LokL3mmL7npLrliqjmgIHmr5TkvovlsLogfCBbQW50aHJvcGljIOa8lOekuiAvIOWHpOWHsOenkeaKgOaKpemBk10oaHR0cHM6Ly90ZWNoLmlmZW5nLmNvbS9jLzh6M2NKcUtBZllDKSB8CnwgMiB8IDIwIOenkuOAjOezlua1hua1h+advumlvOOAjee6r+S7o+eggeinhumikSB8IOimgeaxguWIhuWIq+e8luWGmea1geS9k+aooeaLn+S4juWFieeFp+edgOiJsuS4pOWll+eoi+W6j++8jOmbtuWklumDqOe0oOadkCB8IOWQjOS4iiB8CnwgMyB8IDEwIOWIhumSn+WcqOa1j+iniOWZqOmAoOWPr+i3kSBMaW51eCDnmoTomZrmi5/nlLXohJEgfCA1IOasoeWwneivleaIkOWKnyAzIOasoe+8m+aUvuWuveWIsCAxMiDlsI/ml7blvIDmnLrku4UgMzUg56eS77yIT3B1cyA1LjUg6ZyAIDIg5YiG6ZKf77yJIHwg5ZCM5LiKIHwKfCA0IHwg6LS35qy+5Y2P6K6u5Y6G5qyh5L+u6K6i5LiO6ZmE5Lu25Lqk5Y+J5a6h6K6hIHwg5p+l6YGN5omA5pyJ5L+u6K6i5LiO6ZmE5Lu277yM5Y+R546w5a+55aSW5oqr6Zyy5LiO5Y2P6K6u5LiN5LiA6Ie077yIT3B1cyA1LjUg5pyq5Y+R546w77yJIHwg5ZCM5LiK77yISGViYmlhIOa1i+ivle+8iSB8CnwgNSB8IENsYXVkZSAzRCBCdWlsZHMg5bu65qihIHwg55So6Ieq54S26K+t6KiA5o+P6L+w5bC65a+45LiO6Zu25Lu277yM5Lqn5Ye65Y+v5peL6L2s44CB5ouG6Kej44CB5pS55bC65a+455qEIDNEIOaooeWeiyB8IOWQjOS4iiB8CnwgNiB8IOe9kemhteiuvuiuoeeovyAycHgg5beu5byC5L+u5aSN77yIU29ubmV0IDUuNu+8iSB8IOWvueeFp+iuvuiuoeeov+mAkOWDj+e0oOaJvuW3ruW8guW5tuebtOaOpeaUueS7o+eggSB8IOWQjOS4iiB8CnwgNyB8IOi0ouaKpS/lpJrlhazlj7jlr7nmr5TvvIhTb25uZXQgNS4277yJIHwg55yf5a6e5oqV6LWE6Zeu6aKY6KGo546w5LiOIE9wdXMgNS41IOebuOW9k++8jOiAl+aXtue6puS4gOWNiiB8IOWQjOS4iu+8iFNhbWF5YSDmtYvor5XvvIkgfAp8IDggfCDnvJbnqIvkuI4gQWdlbnQg5bel5L2c5rWBIHwg6YG15a6I6aG555uu57qm5a6a44CB6Ieq5qOA5aSx6LSl5ZCO6Ieq5Yqo5o2i5pa55qGI77yb5aSN5p2C5Lu75Yqh55SoIE9wdXMgNS4277yM5pel5bi45om56YeP55SoIFNvbm5ldCA1LjYgfCBbVHJ5QWxsQVBJIOaooeWei+aPj+i/sF0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1vcHVzLTUtNi5odG1sKSB8CgojIyMg5Y+v55u05o6l5aSN55So55qE5o+Q56S66K+NCgrlrozmlbQgOCDmnaHvvIjku6PnoIHop4bpopEgLyAzRCDlu7rmqKEgLyDmtY/op4jlmajomZrmi5/mnLogLyDlkIjlkIzpmYTku7blrqHorqEgLyDorr7orqHnqL/lr7npvZAgLyDmt7HluqbnoJTmiqUgLyDoh6rmo4Dlvqrnjq8gLyDmqKHlnovliIblt6XvvInop4EgW2V4YW1wbGVzL3Byb21wdHMubWRdKGV4YW1wbGVzL3Byb21wdHMubWQp44CCCgojIyMg5qih5Z6L6Lev55SxCgp8IOS7u+WKoeexu+WeiyB8IOaOqOiNkOaooeWeiyB8IOeQhueUsSB8CnwtLS18LS0tfC0tLXwKfCDlpI3mnYLku6PnoIHjgIHplb/mlofmoaPlrqHorqHjgIHku6PnoIHnlJ/miJDop4bpopEvM0QgfCBbY2xhdWRlLW9wdXMtNS02XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLW9wdXMtNS02Lmh0bWwpIHwgQUEgNjUuMCDnrKwgMe+8jOa3seW6puaOqOeQhuS4jumVv+mTvui3r+S7u+WKoeacgOW8uiB8Cnwg6auY5oCn5Lu35q+UIEFnZW5044CB5YmN56uv5a+56b2Q44CB5pel5bi457yW56iLIHwgW2NsYXVkZS1zb25uZXQtNS02XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLXNvbm5ldC01LTYuaHRtbCkgfCBBQSA1OS4w77yMJDQvMU3vvIznu7zlkIjmjqXov5HkuInkuKrmnIjliY0gT3B1cyA1LjUgfAp8IOWkp+aJuemHj+WIhuexu+OAgeaRmOimgeOAgeWIneetmyB8IFtjbGF1ZGUtaGFpa3UtNS01XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLWhhaWt1LTUtNS5odG1sKSB8ICQwLjEvMU3vvIznq5nlhoUgNTYuNCDkur/osIPnlKggfAp8IOS6uuexu+WBj+WlveWeiyBBZ2VudCAvIOWIm+aEj+S9nOWTgSB8IFtjbGF1ZGUtZmFibGUtNS0yXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvY2xhdWRlLWZhYmxlLTUtMi5odG1sKSB8IExNQXJlbmEgQWdlbnQg57u85ZCI5qac6aaWIDE0NDkgfAoKIyMjIOW/q+mAn+S4iuaJiwoKYGBgYmFzaApleHBvcnQgVFJZQUxMQVBJX0tFWT0i5L2g55qE5a+G6ZKlIgpwaXAgaW5zdGFsbCBvcGVuYWkKcHl0aG9uIGV4YW1wbGVzL2NhbGxfb3B1czU2LnB5CmBgYAoK5oiW5L2/55SoIGN1cmzvvJoKCmBgYGJhc2gKY3VybCBodHRwczovL3RyeWFsbGFwaS5jb20vdjEvY2hhdC9jb21wbGV0aW9ucyBcCiAgLUggIkF1dGhvcml6YXRpb246IEJlYXJlciAkVFJZQUxMQVBJX0tFWSIgXAogIC1IICJDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24iIFwKICAtZCAneyJtb2RlbCI6ImNsYXVkZS1vcHVzLTUtNiIsIm1lc3NhZ2VzIjpbeyJyb2xlIjoidXNlciIsImNvbnRlbnQiOiLnlKjkuIDmrrUgUHl0aG9uIOeUn+aIkOWPr+e8lui+keeahCAzRCDlnLrmma/lubbor7TmmI7lj4LmlbAifV19JwpgYGAKCiMjIyDlrp7mtYvlhaXlj6MgLyBUcnlBbGxBUEkKCi0g8J+TiiBbMjc4IOS4quWcqOaetuaooeWei+Wunua1i+axh+aAu++8iOWQq+acrOaooeWei+S4k+mhteS4jiA4IOW8oOWunuaTjeaIquWbvu+8iV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvKQotIPCflI4gW2NsYXVkZS1vcHVzLTUtNiDlrp7mtYvkuJPpobVdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9jbGF1ZGUtb3B1cy01LTYuaHRtbCkKLSDwn5SOIFtjbGF1ZGUtc29ubmV0LTUtNiDlrp7mtYvkuJPpobVdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9jbGF1ZGUtc29ubmV0LTUtNi5odG1sKQotIPCfjJAgW1RyeUFsbEFQSSDmqKHlnovlub/lnLpdKGh0dHBzOi8vdHJ5YWxsYXBpLmNvbS9wcmljaW5nKQoKIyMjIOWPguiAg+adpea6kAoKMS4gW0FudGhyb3BpYyDlj5HluIMgT3B1cyA1LjYgLyBTb25uZXQgNS42IOS4jiAzRCBCdWlsZHPvvIjlh6Tlh7Dnp5HmioDvvIwyMDI2LTEyLTIy77yJXShodHRwczovL3RlY2guaWZlbmcuY29tL2MvOHozY0pxS0FmWUMpCjIuIFtBcnRpZmljaWFsIEFuYWx5c2lzIOaZuuiDveaMh+aVsCB2NS4x77yIMTItMjIg5pu05paw77yJXShodHRwczovL2ludGVncmF0ZWQtaW50ZWxsaWdlbmNlLnByby9iZW5jaG1hcmtzP2xhbmc9ZW4pCjMuIFtBcmVuYSBBSSDlpKfmqKHlnovmjpLooYzmppzkuK3mlofplZzlg4/vvIgxMi0yMyDlkIzmraXvvIldKGh0dHBzOi8vYXJlbmEuYXRlYXNlLmRldi8/dGFiPW92ZXJ2aWV3KQo0LiBbVHJ5QWxsQVBJIOWunua1i+aVsOaNruW/q+eFp10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvKQoKIyMjIOiBlOezu+S4juWFjei0owoK5pys5LuT5bqT5Li6KirpnZ7lrpjmlrkqKuekvuWMuuaVtOeQhu+8jOS4jiBBbnRocm9waWMg5peg5YWz77yb5qac5Y2V5LiO5Lu35qC86ZqP5pe26Ze05Y+Y5YyW77yM6K+35Lul5a6Y5pa55paH5qGj5Y+K6LCD55So5b2T5pel6aG16Z2i5Li65YeG44CC5Y+N6aaI6K+35L2/55SoIFtHaXRIdWIgSXNzdWUg6IGU57O76KGo5Y2VXShodHRwczovL2dpdGh1Yi5jb20veGlhbnl1MTEwL2F3ZXNvbWUtY2xhdWRlLW9wdXMtNS02L2lzc3Vlcy9uZXc/dGVtcGxhdGU9Y29udGFjdC55bWwp77yM6K+35Yu/5o+Q5Lqk55yf5a6eIEFQSSBLZXnjgIIKCi0tLQoKIyMg8J+HrPCfh6cgRW5nbGlzaAoKQSBjdXJhdGVkLCBub24tb2ZmaWNpYWwgZGlyZWN0b3J5IG9mICoqQ2xhdWRlIE9wdXMgNS42KiogKHJlbGVhc2VkIDIwMjYtMTItMjIpOiByZWFsIGRlbW9zLCByZXByb2R1Y2libGUgcHJvbXB0cywgYmVuY2htYXJrIGNvbnRleHQsIG1vZGVsIHJvdXRpbmcsIGFuZCBydW5uYWJsZSBPcGVuQUktY29tcGF0aWJsZSBleGFtcGxlcy4KCi0gKipXaHkgaXQgbWF0dGVycyoqOiBzY29yZWQgKio2NS4wICgjMSkqKiBvbiB0aGUgQXJ0aWZpY2lhbCBBbmFseXNpcyBJbnRlbGxpZ2VuY2UgSW5kZXggdjUuMSwgd2l0aCBzdGFuZG91dCBjb2RlLWRyaXZlbiB2aWRlbyAvIDNEIHJlbmRlcmluZywgYW4gaW4tYnJvd3NlciBMaW51eCBWTSBidWlsdCBpbiAxMCBtaW51dGVzLCBhbmQgbG9uZy1kb2N1bWVudCBhdHRhY2htZW50IGNyb3NzLWNoZWNraW5nLgotICoqVmVyaWZpZWQgYWNjZXNzKio6IFtjbGF1ZGUtb3B1cy01LTYgbW9kZWwgcGFnZV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2NsYXVkZS1vcHVzLTUtNi5odG1sKSDCtyBbMjc4LW1vZGVsIHZlcmlmaWVkIGh1Yl0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvKSDCtyBgYmFzZV91cmw9aHR0cHM6Ly90cnlhbGxhcGkuY29tL3YxYAotICoqQ29udGVudHMqKjogW2Nhc2UgZGlyZWN0b3J5XSgjLeeyvumAieahiOS+i+ebruW9lSkgwrcgWzggcHJvbXB0c10oZXhhbXBsZXMvcHJvbXB0cy5tZCkgwrcgW3J1bm5hYmxlIGV4YW1wbGVdKGV4YW1wbGVzL2NhbGxfb3B1czU2LnB5KSDCtyBbc3RydWN0dXJlZCBiZW5jaG1hcmsgZGF0YV0oZGF0YS9iZW5jaG1hcmtzLmpzb24pCi0gKipDb250YWN0Kio6IFtHaXRIdWIgSXNzdWUgZm9ybV0oaHR0cHM6Ly9naXRodWIuY29tL3hpYW55dTExMC9hd2Vzb21lLWNsYXVkZS1vcHVzLTUtNi9pc3N1ZXMvbmV3P3RlbXBsYXRlPWNvbnRhY3QueW1sKSAobm8gZW1haWwsIG5vIEFQSSBrZXlzKS4K
+<div align="center">
+
+# ✨ Awesome Claude Opus 5.6
+
+**最全 Opus 5.6 中文实战目录 · 案例 / 提示词 / 基准 / 模型路由 / 可运行示例**
+
+[![Agent Skills](https://img.shields.io/badge/Curated-2026--12--22-8b5cf6)](#-为什么是-opus-56)
+[![Artificial Analysis](https://img.shields.io/badge/AA%20Intelligence-65.0%20%231-e11d48)](#-热度与榜单)
+[![TryAllAPI 实测](https://img.shields.io/badge/TryAllAPI-17.9%E4%BA%BF%E8%B0%83%E7%94%A8-059669)](#-实测入口--tryallapi)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[中文](#-中文) · [English](#-english) · [案例目录](#-精选案例目录) · [提示词](#-可直接复用的提示词) · [模型路由](#-模型路由)
+
+</div>
+
+---
+
+## 🇨🇳 中文
+
+> ### 🚀 在哪里用（已实测可用）
+>
+> - **TryAllAPI 统一入口**：<https://tryallapi.com/> （OpenAI 兼容，`https://tryallapi.com/v1`；国内节点 `https://api.tryallapi.com/v1`）
+> - **Opus 5.6 实测专页**：[claude-opus-5-6 模型页（价格 / 分组倍率 / 接口）](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html)
+> - **278 模型实测汇总**：<https://xianyu110.github.io/tryallapi-hub/> ｜ [全部模型索引](<https://xianyu110.github.io/tryallapi-hub/#全模型索引>)
+
+### 为什么是 Opus 5.6
+
+2026-12-22，Anthropic 同时发布 **Claude Opus 5.6** 与 **Claude Sonnet 5.6**，并把 Sonnet 5.6 下放为免费版默认。Opus 5.6 在 Artificial Analysis 智能指数 v5.1 中以 **65.0 分登顶**，比 Opus 5.5 提升约 10 分；发布当天即成为 TryAllAPI 站内调用量最高的新模型之一（**17.9 亿**次调用统计口径）。
+
+它最出圈的不是单一跑分，而是**「用代码直接生成可修改的视频 / 3D / 运行环境」**这一类端到端创作能力：后期改一个数字、改一段参数即可重新渲染，而不是重跑一次不可编辑的生成。
+
+### 速览（TryAllAPI 站内实测口径）
+
+| 模型 ID | 厂商 | 上架日期 | 站内 unit_price | 分组倍率(入/出) | 能力标签 | 实测专页 |
+|---|---|---|---:|---|---|---|
+| `claude-opus-5-6` | Anthropic | 2026-12-22 | $4 | 2 / 5 | 对话,工具,识图,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html) |
+| `claude-sonnet-5-6` | Anthropic | 2026-12-22 | $2 | 1 / 5 | 对话,识图,工具,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html) |
+| `claude-haiku-5-5` | Anthropic | 2026-10-08 | $0.1 | 0.05 / 5 | 对话,识图,思考,工具,1M,联网 | [查看](https://xianyu110.github.io/tryallapi-hub/models/claude-haiku-5-5.html) |
+| `claude-fable-5-2` | Anthropic | 2026-11-10 | $8 | 4 / 5 | 对话,识图,工具,1M | [查看](https://xianyu110.github.io/tryallapi-hub/models/claude-fable-5-2.html) |
+
+> 计费口径：实际扣费 = 表中 `unit_price` × 令牌分组倍率；购买分组不同单价不同，以 [模型实测专页](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html) 和调用当日页面为准。上表为 2026-12-23 快照。
+
+### 热度与榜单
+
+| 来源 | 结果 | 口径说明 |
+|---|---|---|
+| Artificial Analysis 智能指数 v5.1（12-22） | **Opus 5.6 65.0 第 1**；Fable 5.2 62.0；GPT-6.3 Astra 61.0；Sonnet 5.6 59.0 | 客观评测综合分 |
+| LMArena 人类偏好（12-23） | 文本对话 GPT-6.3 Astra 1552 第 1；Agent 综合 Claude Fable 5.2 1449 第 1 | 盲测人类偏好，**与客观榜第一名不同** |
+| TryAllAPI 站内调用量 | `claude-opus-5-6` 17.9 亿、`claude-sonnet-5-6` 2.03 亿 | 真实调用热度，非榜单 |
+
+### 精选案例目录
+
+| # | 场景 | 做法 / 关键提示 | 来源 |
+|---|---|---|---|
+| 1 | 红杉林 → 针叶 → 原子「一镜到底」 | 让模型自写程序渲染连续尺度镜头，画面角落显示动态比例尺 | [Anthropic 演示 / 凤凰科技报道](https://tech.ifeng.com/c/8z3cJqKAfYC) |
+| 2 | 20 秒「糖浆浇松饼」纯代码视频 | 要求分别编写流体模拟与光照着色两套程序，零外部素材 | 同上 |
+| 3 | 10 分钟在浏览器造可跑 Linux 的虚拟电脑 | 5 次尝试成功 3 次；放宽到 12 小时开机仅 35 秒（Opus 5.5 需 2 分钟） | 同上 |
+| 4 | 贷款协议历次修订与附件交叉审计 | 查遍所有修订与附件，发现对外披露与协议不一致（Opus 5.5 未发现） | 同上（Hebbia 测试） |
+| 5 | Claude 3D Builds 建模 | 用自然语言描述尺寸与零件，产出可旋转、拆解、改尺寸的 3D 模型 | 同上 |
+| 6 | 网页设计稿 2px 差异修复（Sonnet 5.6） | 对照设计稿逐像素找差异并直接改代码 | 同上 |
+| 7 | 财报/多公司对比（Sonnet 5.6） | 真实投资问题表现与 Opus 5.5 相当，耗时约一半 | 同上（Samaya 测试） |
+| 8 | 编程与 Agent 工作流 | 遵守项目约定、自检失败后自动换方案；复杂任务用 Opus 5.6，日常批量用 Sonnet 5.6 | [TryAllAPI 模型描述](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html) |
+
+### 可直接复用的提示词
+
+完整 8 条（代码视频 / 3D 建模 / 浏览器虚拟机 / 合同附件审计 / 设计稿对齐 / 深度研报 / 自检循环 / 模型分工）见 [examples/prompts.md](examples/prompts.md)。
+
+### 模型路由
+
+| 任务类型 | 推荐模型 | 理由 |
+|---|---|---|
+| 复杂代码、长文档审计、代码生成视频/3D | [claude-opus-5-6](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html) | AA 65.0 第 1，深度推理与长链路任务最强 |
+| 高性价比 Agent、前端对齐、日常编程 | [claude-sonnet-5-6](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html) | AA 59.0，$4/1M，综合接近三个月前 Opus 5.5 |
+| 大批量分类、摘要、初筛 | [claude-haiku-5-5](https://xianyu110.github.io/tryallapi-hub/models/claude-haiku-5-5.html) | $0.1/1M，站内 56.4 亿调用 |
+| 人类偏好型 Agent / 创意作品 | [claude-fable-5-2](https://xianyu110.github.io/tryallapi-hub/models/claude-fable-5-2.html) | LMArena Agent 综合榜首 1449 |
+
+### 快速上手
+
+```bash
+export TRYALLAPI_KEY="你的密钥"
+pip install openai
+python examples/call_opus56.py
+```
+
+或使用 curl：
+
+```bash
+curl https://tryallapi.com/v1/chat/completions \
+  -H "Authorization: Bearer $TRYALLAPI_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"claude-opus-5-6","messages":[{"role":"user","content":"用一段 Python 生成可编辑的 3D 场景并说明参数"}]}'
+```
+
+### 实测入口 / TryAllAPI
+
+- 📊 [278 个在架模型实测汇总（含本模型专页与 8 张实操截图）](https://xianyu110.github.io/tryallapi-hub/)
+- 🔎 [claude-opus-5-6 实测专页](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html)
+- 🔎 [claude-sonnet-5-6 实测专页](https://xianyu110.github.io/tryallapi-hub/models/claude-sonnet-5-6.html)
+- 🌐 [TryAllAPI 模型广场](https://tryallapi.com/pricing)
+
+### 参考来源
+
+1. [Anthropic 发布 Opus 5.6 / Sonnet 5.6 与 3D Builds（凤凰科技，2026-12-22）](https://tech.ifeng.com/c/8z3cJqKAfYC)
+2. [Artificial Analysis 智能指数 v5.1（12-22 更新）](https://integrated-intelligence.pro/benchmarks?lang=en)
+3. [Arena AI 大模型排行榜中文镜像（12-23 同步）](https://arena.atease.dev/?tab=overview)
+4. [TryAllAPI 实测数据快照](https://xianyu110.github.io/tryallapi-hub/)
+
+### 联系与免责
+
+本仓库为**非官方**社区整理，与 Anthropic 无关；榜单与价格随时间变化，请以官方文档及调用当日页面为准。反馈请使用 [GitHub Issue 联系表单](https://github.com/xianyu110/awesome-claude-opus-5-6/issues/new?template=contact.yml)，请勿提交真实 API Key。
+
+---
+
+## 🇬🇧 English
+
+A curated, non-official directory of **Claude Opus 5.6** (released 2026-12-22): real demos, reproducible prompts, benchmark context, model routing, and runnable OpenAI-compatible examples.
+
+- **Why it matters**: scored **65.0 (#1)** on the Artificial Analysis Intelligence Index v5.1, with standout code-driven video / 3D rendering, an in-browser Linux VM built in 10 minutes, and long-document attachment cross-checking.
+- **Verified access**: [claude-opus-5-6 model page](https://xianyu110.github.io/tryallapi-hub/models/claude-opus-5-6.html) · [278-model verified hub](https://xianyu110.github.io/tryallapi-hub/) · `base_url=https://tryallapi.com/v1`
+- **Contents**: [case directory](#-精选案例目录) · [8 prompts](examples/prompts.md) · [runnable example](examples/call_opus56.py) · [structured benchmark data](data/benchmarks.json)
+- **Contact**: [GitHub Issue form](https://github.com/xianyu110/awesome-claude-opus-5-6/issues/new?template=contact.yml) (no email, no API keys).

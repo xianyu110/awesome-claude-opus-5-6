@@ -1,1 +1,37 @@
-ewogICJhc19vZiI6ICIyMDI2LTEyLTIzIiwKICAic25hcHNob3QiOiAidHJ5YWxsYXBpLWh1Yi9wcmljaW5nLmpzb24iLAogICJzb3VyY2VzIjogewogICAgImFhIjogImh0dHBzOi8vaW50ZWdyYXRlZC1pbnRlbGxpZ2VuY2UucHJvL2JlbmNobWFya3M/bGFuZz1lbiIsCiAgICAiYXJlbmEiOiAiaHR0cHM6Ly9hcmVuYS5hdGVhc2UuZGV2Lz90YWI9b3ZlcnZpZXciLAogICAgImFudGhyb3BpY19jb3ZlcmFnZSI6ICJodHRwczovL3RlY2guaWZlbmcuY29tL2MvOHozY0pxS0FmWUMiCiAgfSwKICAiaW50ZWxsaWdlbmNlX2luZGV4X3Y1XzFfMjAyNl8xMl8yMiI6IFsKICAgIHsKICAgICAgIm1vZGVsIjogImNsYXVkZS1vcHVzLTUtNiIsCiAgICAgICJzY29yZSI6IDY1LjAKICAgIH0sCiAgICB7CiAgICAgICJtb2RlbCI6ICJjbGF1ZGUtZmFibGUtNS0yIiwKICAgICAgInNjb3JlIjogNjIuMAogICAgfSwKICAgIHsKICAgICAgIm1vZGVsIjogImdwdC02LjMtYXN0cmEiLAogICAgICAic2NvcmUiOiA2MS4wCiAgICB9LAogICAgewogICAgICAibW9kZWwiOiAiY2xhdWRlLXNvbm5ldC01LTYiLAogICAgICAic2NvcmUiOiA1OS4wCiAgICB9LAogICAgewogICAgICAibW9kZWwiOiAiZ2VtaW5pLTQtbmVvbiIsCiAgICAgICJzY29yZSI6IDU5LjAKICAgIH0KICBdLAogICJ0cnlhbGxhcGlfdXNhZ2VfY291bnQiOiB7CiAgICAiY2xhdWRlLW9wdXMtNS02IjogMTc5MzYwOTkyMCwKICAgICJjbGF1ZGUtc29ubmV0LTUtNiI6IDIwMzIyNzk1NiwKICAgICJjbGF1ZGUtaGFpa3UtNS01IjogNTY0MjA2NTE0MiwKICAgICJjbGF1ZGUtZmFibGUtNS0yIjogMTM2NjEwMDgyODMKICB9Cn0K
+{
+  "as_of": "2026-12-23",
+  "snapshot": "tryallapi-hub/pricing.json",
+  "sources": {
+    "aa": "https://integrated-intelligence.pro/benchmarks?lang=en",
+    "arena": "https://arena.atease.dev/?tab=overview",
+    "anthropic_coverage": "https://tech.ifeng.com/c/8z3cJqKAfYC"
+  },
+  "intelligence_index_v5_1_2026_12_22": [
+    {
+      "model": "claude-opus-5-6",
+      "score": 65.0
+    },
+    {
+      "model": "claude-fable-5-2",
+      "score": 62.0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "score": 61.0
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "score": 59.0
+    },
+    {
+      "model": "gemini-4-neon",
+      "score": 59.0
+    }
+  ],
+  "tryallapi_usage_count": {
+    "claude-opus-5-6": 1793609920,
+    "claude-sonnet-5-6": 203227956,
+    "claude-haiku-5-5": 5642065142,
+    "claude-fable-5-2": 13661008283
+  }
+}
