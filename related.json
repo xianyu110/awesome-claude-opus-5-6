@@ -1,13 +1,13 @@
 {
   "repo": "xianyu110/awesome-claude-opus-5-6",
-  "updated_at": "2026-12-23T14:55:46Z",
+  "updated_at": "2026-12-23T15:01:27Z",
   "count": 30,
-  "total_stars": 1512020,
+  "total_stars": 1512041,
   "repos": [
     {
       "full_name": "affaan-m/ECC",
       "html_url": "https://github.com/affaan-m/ECC",
-      "stars": 327262,
+      "stars": 327264,
       "language": "JavaScript",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "topics": [
@@ -25,7 +25,7 @@
     {
       "full_name": "multica-ai/andrej-karpathy-skills",
       "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "stars": 242808,
+      "stars": 242810,
       "language": "",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "topics": [],
@@ -91,7 +91,7 @@
     {
       "full_name": "Nutlope/hallmark",
       "html_url": "https://github.com/Nutlope/hallmark",
-      "stars": 72264,
+      "stars": 72267,
       "language": "CSS",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "topics": [],
@@ -130,7 +130,7 @@
     {
       "full_name": "Imbad0202/academic-research-skills",
       "html_url": "https://github.com/Imbad0202/academic-research-skills",
-      "stars": 61585,
+      "stars": 61587,
       "language": "Python",
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "topics": [
@@ -148,7 +148,7 @@
     {
       "full_name": "K-Dense-AI/scientific-agent-skills",
       "html_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "stars": 61499,
+      "stars": 61500,
       "language": "Python",
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "topics": [
@@ -204,7 +204,7 @@
     {
       "full_name": "sickn33/agentic-awesome-skills",
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 54584,
+      "stars": 54589,
       "language": "Python",
       "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "topics": [
@@ -325,7 +325,7 @@
     {
       "full_name": "lemomo-ai/lemo-opuscar",
       "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "stars": 32409,
+      "stars": 32411,
       "language": "JavaScript",
       "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
       "topics": [
@@ -394,7 +394,7 @@
     {
       "full_name": "gamedev-skills/awesome-gamedev-agent-skills",
       "html_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
-      "stars": 17577,
+      "stars": 17579,
       "language": "Python",
       "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
       "topics": [
@@ -459,7 +459,7 @@
     {
       "full_name": "BehiSecc/awesome-claude-skills",
       "html_url": "https://github.com/BehiSecc/awesome-claude-skills",
-      "stars": 10575,
+      "stars": 10576,
       "language": "",
       "description": "A curated list of Claude Skills.",
       "topics": [],
@@ -543,7 +543,7 @@
     {
       "full_name": "Vincentwei1021/mg-styles-15",
       "html_url": "https://github.com/Vincentwei1021/mg-styles-15",
-      "stars": 5050,
+      "stars": 5051,
       "language": "Python",
       "description": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
       "topics": [],
