@@ -1,0 +1,25 @@
+{
+  "repo": "xianyu110/awesome-claude-opus-5-6",
+  "section_title": "同类仓库",
+  "max_results": 30,
+  "readme_rows": 20,
+  "per_query": 15,
+  "min_stars": 10,
+  "max_age_days": 365,
+  "search_delay_seconds": 2.0,
+  "queries": [
+    "awesome claude in:name,description",
+    "claude opus in:name,description",
+    "claude-opus in:name,description",
+    "claude skills in:name,description",
+    "claude code awesome in:name,description",
+    "awesome-claude in:name,description"
+  ],
+  "seeds": [
+    "hesreallyhim/awesome-claude-code",
+    "travisvn/awesome-claude-skills"
+  ],
+  "include_keywords": ["claude", "opus", "sonnet", "haiku", "fable", "anthropic"],
+  "exclude_keywords": ["jailbreak", "leak", "crack", "keygen", "porn", "free-api-key", "trading", "openclaw"],
+  "exclude_owners": ["xianyu110"]
+}
