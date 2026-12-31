@@ -108,30 +108,30 @@ curl https://tryallapi.com/v1/chat/completions \
 <!-- RELATED:START -->
 ## 🔭 同类仓库（每日自动更新）
 
-> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：claude, opus, sonnet, haiku, fable, anthropic），按星标排序自动更新；最近更新：**2026-12-29**。完整 30 个仓库数据见 [`related.json`](related.json)。
+> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：claude, opus, sonnet, haiku, fable, anthropic），按星标排序自动更新；最近更新：**2026-12-31**。完整 30 个仓库数据见 [`related.json`](related.json)。
 
 | 仓库 | 星标 | 语言 | 简介 |
 | --- | ---: | --- | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 331,279 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, and res… |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 243,755 | — | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observa… |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 115,135 | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram typ… |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 82,434 | Python | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflo… |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 73,496 | CSS | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 69,197 | JavaScript | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth en… |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,081 | Python | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,00… |
-| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 62,079 | Python | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 61,000 | Python | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code… |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 55,836 | Python | 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds lo… |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,716 | TypeScript | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, l… |
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46,981 | PowerShell | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-p… |
-| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 44,950 | Shell | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete… |
-| [wshobson/agents](https://github.com/wshobson/agents) | 44,231 | Python | Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode,… |
-| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 34,251 | JavaScript | A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each styl… |
-| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27,584 | Shell | A collection of 100+ specialized Claude Code subagents covering a wide range of development use… |
-| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 19,025 | Python | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for G… |
-| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | 18,262 | — | A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Wat… |
-| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | 16,225 | — | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflo… |
-| [NoeFabris/opencode-antigravity-auth](https://github.com/NoeFabris/opencode-antigravity-auth) | 11,195 | TypeScript | Enable Opencode to authenticate against Antigravity (Google's IDE) via OAuth so you can use Ant… |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 332,378 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, and res… |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 244,200 | — | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observa… |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | 116,062 | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram typ… |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 82,552 | Python | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflo… |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 73,901 | CSS | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 70,153 | JavaScript | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth en… |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 62,266 | Python | Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,00… |
+| [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 62,247 | Python | Academic Research Skills for Claude Code: research → write → review → revise → finalize |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 61,140 | Python | A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code… |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 56,081 | Python | 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds lo… |
+| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,783 | TypeScript | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, l… |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 47,054 | PowerShell | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-p… |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 45,242 | Shell | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete… |
+| [wshobson/agents](https://github.com/wshobson/agents) | 44,293 | Python | Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode,… |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 34,775 | JavaScript | A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each styl… |
+| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | 27,620 | Shell | A collection of 100+ specialized Claude Code subagents covering a wide range of development use… |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 19,629 | Python | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for G… |
+| [yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | 18,322 | — | A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Wat… |
+| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | 16,244 | — | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflo… |
+| [NoeFabris/opencode-antigravity-auth](https://github.com/NoeFabris/opencode-antigravity-auth) | 11,198 | TypeScript | Enable Opencode to authenticate against Antigravity (Google's IDE) via OAuth so you can use Ant… |
 
 _表格仅展示前 20 个，其余见 [`related.json`](related.json)。_
 
